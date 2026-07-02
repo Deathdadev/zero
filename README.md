@@ -122,4 +122,7 @@ There is no plugin-managed HTTP endpoint to call with `curl`. For scripted autom
 - Upstream start command: `zero`
 - Headless mode: `zero exec "your task here"`
 - Upstream repository: <https://github.com/Gitlawb/zero>
+
+## Development notes
+- Structure used as a template for this plugin: https://github.com/cocktailpeanut/openclaude
 - Install details: <https://github.com/Gitlawb/zero/blob/main/docs/INSTALL.md>
